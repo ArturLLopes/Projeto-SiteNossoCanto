@@ -55,7 +55,7 @@ export const memorialInfo4: Memorial = {
   birthPlace: "",
   deathPlace: "",
   quote:
-    "Toda história é contemporânea, na medida em que o passado é            apreendido no presente e reponde, portanto, a seus interesses, o que            não só é inevitável como legítimo. Pois que a história é duração, o            passado é ao mesmo tempo passado e presente (Le Goff, 2013,p. 53).",
+    "Toda história é contemporânea, na medida em que o passado é  apreendido no presente e responde, portanto, a seus interesses, o que não só é inevitável como legítimo. Pois que a história é duração, o            passado é ao mesmo tempo passado e presente (Le Goff, 2013,p. 53).",
   biography: [],
   familyCredit: "",
 };
@@ -187,6 +187,12 @@ export const timelineEvents: TimelineEvent[] = [
     title: "Gravação",
     description:
       "Gravou CD ao vivo na Sala Cecília Meireles com o Coral Harte Vocal.",
+  },
+  {
+    date: "1996",
+    title: "Pérolas e Corais",
+    description:
+      "O Coral Harte Vocal participou da série  Pérolas e Corais promovido pelo Centro Cultural Banco do Brasil (CCBB) em um concerto com Francis Hime",
   },
   {
     date: "2000",
