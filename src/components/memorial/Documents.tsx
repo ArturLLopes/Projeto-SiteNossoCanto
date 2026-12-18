@@ -11,6 +11,7 @@ import {
   ChevronRight,
   Images,
   ZoomIn,
+  Newspaper,
 } from "lucide-react";
 import Image from "next/image";
 import { Card } from "@/components/ui/Card";
@@ -59,6 +60,8 @@ export function Documents() {
         return <BookOpen className="h-5 w-5" />;
       case "dedicatorias":
         return <Calendar className="h-5 w-5" />;
+      case "reportagens":
+        return <Newspaper className="h-5 w-5" />;
       default:
         return <BookOpen className="h-5 w-5" />;
     }
@@ -67,10 +70,18 @@ export function Documents() {
   function getItemImages(item: DocumentItem): string[] {
     const list: string[] = [];
     if (item.images && item.images.length > 0) {
-      list.push(...item.images);
+      for (const img of item.images) {
+        const clean = img.trim();
+        if (clean && !list.includes(clean)) {
+          list.push(clean);
+        }
+      }
     }
-    if (item.imageUrl && !list.includes(item.imageUrl)) {
-      list.push(item.imageUrl);
+    if (item.imageUrl) {
+      const clean = item.imageUrl.trim();
+      if (clean && !list.includes(clean)) {
+        list.push(clean);
+      }
     }
     return list;
   }
@@ -94,7 +105,7 @@ export function Documents() {
         description="Preservação de registros originais, cartazes de concertos, convites comemorativos e correspondências que contam a história do Canto Coral e de Solange Pinto Mendonça."
       />
 
-      {/* Sub-menu das 3 divisões */}
+      {/* Sub-menu das divisões */}
       <div className="flex flex-wrap items-center gap-1.5 rounded-2xl border border-[var(--border)] bg-[#f8f5ee] p-1.5 shadow-sm sm:gap-2.5">
         <button
           type="button"
@@ -162,64 +173,80 @@ export function Documents() {
             </div>
 
             {/* Grid de documentos */}
-            <div className="mt-4 grid grid-cols-1 gap-3.5 sm:grid-cols-2 md:grid-cols-3">
-              {division.items.map((item: DocumentItem) => {
-                const itemImages = getItemImages(item);
-                const coverImage = itemImages[0];
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() =>
-                      handleOpenDoc(item, division.title, division.dateRange)
-                    }
-                    className="group rounded-2xl text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sage)]"
-                  >
-                    <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-white transition group-hover:shadow-md">
-                      {/* Visualização / miniatura */}
-                      {coverImage ? (
-                        <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#e8e4db]">
-                          <Image
-                            src={coverImage}
-                            alt={item.title}
-                            fill
-                            sizes="(max-width: 639px) 100vw, (max-width: 767px) 50vw, 33vw"
-                            loading="lazy"
-                            className="object-cover transition duration-300 group-hover:scale-105"
-                          />
-                          {itemImages.length > 1 && (
-                            <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur">
-                              <Images className="h-3 w-3" />
-                              {itemImages.length} fotos
-                            </span>
-                          )}
-                        </div>
-                      ) : (
-                        <div className="placeholder-sheen flex aspect-[4/3] flex-col justify-between p-3.5 text-xs text-[#6d716a]">
-                          <div className="flex items-center justify-between">
-                            <span className="rounded-md border border-[var(--border)] bg-white/70 px-2 py-0.5 font-mono text-[10px] text-[#555]">
-                              DOCUMENTO
-                            </span>
-
-                            {getDivisionIcon(item.category)}
+            {division.items.length > 0 ? (
+              <div className="mt-4 grid grid-cols-1 gap-3.5 sm:grid-cols-2 md:grid-cols-3">
+                {division.items.map((item: DocumentItem) => {
+                  const itemImages = getItemImages(item);
+                  const coverImage = itemImages[0];
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() =>
+                        handleOpenDoc(item, division.title, division.dateRange)
+                      }
+                      className="group rounded-2xl text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sage)]"
+                    >
+                      <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-white transition group-hover:shadow-md">
+                        {/* Visualização / miniatura */}
+                        {coverImage ? (
+                          <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#e8e4db]">
+                            <Image
+                              src={coverImage}
+                              alt={item.title}
+                              fill
+                              sizes="(max-width: 639px) 100vw, (max-width: 767px) 50vw, 33vw"
+                              loading="lazy"
+                              className="object-cover transition duration-300 group-hover:scale-105"
+                            />
+                            {itemImages.length > 1 && (
+                              <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-black/65 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur">
+                                <Images className="h-3 w-3" />
+                                {itemImages.length} fotos
+                              </span>
+                            )}
                           </div>
+                        ) : (
+                          <div className="placeholder-sheen flex aspect-[4/3] flex-col justify-between p-3.5 text-xs text-[#6d716a]">
+                            <div className="flex items-center justify-between">
+                              <span className="rounded-md border border-[var(--border)] bg-white/70 px-2 py-0.5 font-mono text-[10px] text-[#555]">
+                                {item.category === "reportagens"
+                                  ? "REPORTAGEM"
+                                  : "DOCUMENTO"}
+                              </span>
 
-                          <span className="line-clamp-2 font-medium text-[#4f564b]">
+                              {getDivisionIcon(item.category)}
+                            </div>
+
+                            <span className="line-clamp-2 font-medium text-[#4f564b]">
+                              {item.title}
+                            </span>
+                          </div>
+                        )}
+                        {/* Texto informativo */}
+                        <div className="p-3">
+                          <h4 className="line-clamp-1 font-display text-sm font-semibold text-[#383e35]">
                             {item.title}
-                          </span>
+                          </h4>
                         </div>
-                      )}
-                      {/* Texto informativo */}
-                      <div className="p-3">
-                        <h4 className="line-clamp-1 font-display text-sm font-semibold text-[#383e35]">
-                          {item.title}
-                        </h4>
                       </div>
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
+                    </button>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="mt-4 flex min-h-36 flex-col items-center justify-center rounded-2xl border border-dashed border-[var(--border)] bg-[#fbfaf7] px-5 py-8 text-center text-sm text-[var(--warm-gray)]">
+                <span className="mb-2 text-[var(--sage-dark)]">
+                  {getDivisionIcon(division.id)}
+                </span>
+                <p className="font-medium text-[#4f564b]">
+                  Em breve novos registros nesta seção.
+                </p>
+                <p className="mt-1 text-xs">
+                  Acervo em processo de catalogação e digitalização.
+                </p>
+              </div>
+            )}
           </Card>
         ))}
       </div>
@@ -345,10 +372,12 @@ export function Documents() {
                 <span className="font-medium text-[var(--sage-dark)]">
                   Divisão: {selectedDoc.divisionTitle}
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#f4f1ea] px-2.5 py-0.5 font-medium text-[#444]">
-                  <Calendar className="h-3 w-3" />
-                  {selectedDoc.item.date}
-                </span>
+                {selectedDoc.item.date && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#f4f1ea] px-2.5 py-0.5 font-medium text-[#444]">
+                    <Calendar className="h-3 w-3" />
+                    {selectedDoc.item.date}
+                  </span>
+                )}
               </div>
 
               <div>

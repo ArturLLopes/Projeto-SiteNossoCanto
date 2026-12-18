@@ -2206,6 +2206,644 @@ export const documentDivisions: DocumentDivision[] = [
       },
     ],
   },
+  {
+    id: "reportagens",
+    title: "Reportagens",
+    description:
+      "Recortes de jornais, matérias em revistas, entrevistas e registros publicados na imprensa.",
+    dateRange: "",
+    items: [
+      {
+        id: "doc-reportagem-a1",
+        title: "Jornal do Brasil, 11/10/1976",
+        description:
+          "Reportagem sobre o V Concurso de Corais do Rio de Janeiro patrocinado pelo Jornal do Brasil e Rádio Jornal do Brasil com menção ao Coral do Colégio Estadual Brigadeiro Schorcht no Jornal do Brasil (Caderno B) de 11/10/1976 (p. 8).",
+        date: "11/10/1976",
+        category: "reportagens",
+        notes: "",
+        images: [
+          "/images/documentos/_reportagens/A1a.jpg",
+          "/images/documentos/_reportagens/A1b.jpg",
+        ],
+      },
+      {
+        id: "doc-reportagem-a2",
+        title: "Jornal do Brasil, 18/10/1976",
+        description:
+          "Reportagem sobre a final do 5º Concurso de Corais do Rio de Janeiro patrocinado pelo Jornal do Brasil e Rádio Jornal do Brasil com menção ao Coral do Colégio Estadual Brigadeiro Schorcht no Jornal do Brasil (1º Caderno) de 18/10/1976 (p. 14).",
+        date: "18/10/1976",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A2.jpg"],
+      },
+      {
+        id: "doc-reportagem-a3",
+        title: "Jornal do Brasil, 20/10/1976",
+        description:
+          "Reportagem sobre o V Concurso de Corais do Rio de Janeiro patrocinado pelo Jornal do Brasil e Rádio Jornal do Brasil com crítica musical de Edino Krieger e menção ao Coral do Colégio Estadual Brigadeiro Schorcht no Jornal do Brasil (Caderno B) de 20/10/1976 (p. 4).",
+        date: "20/10/1976",
+        category: "reportagens",
+        notes: "",
+        images: [
+          "/images/documentos/_reportagens/A3a.jpg",
+          "/images/documentos/_reportagens/A3b.jpg",
+        ],
+      },
+      {
+        id: "doc-reportagem-a4",
+        title: "O Globo, 3/4/1982",
+        description:
+          "Divulgação do concerto em comemoração aos 60 anos da Semana de Arte Moderna com participação do Coral Harmonia no Jornal O Globo de 3/4/1982 (p. 8).",
+        date: "3/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A4.jpg"],
+      },
+      {
+        id: "doc-reportagem-a5",
+        title: "O Globo, 4/4/1982",
+        description:
+          "Divulgação do concerto em comemoração aos 60 anos da Semana de Arte Moderna com participação do Coral Harmonia no Jornal O Globo de 4/4/1982 (p. 9).",
+        date: "4/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A5.jpg"],
+      },
+      {
+        id: "doc-reportagem-a6",
+        title: "O Globo, 5/4/1982 (p. 21)",
+        description:
+          "Divulgação do concerto em comemoração aos 60 anos da Semana de Arte Moderna com participação do Coral Harmonia no Jornal O Globo de 5/4/1982 (p. 21).",
+        date: "5/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A6.jpg"],
+      },
+      {
+        id: "doc-reportagem-a7",
+        title: "O Globo, 5/4/1982 (p. 24)",
+        description:
+          "Divulgação do concerto em comemoração aos 60 anos da Semana de Arte Moderna com participação do Coral Harmonia no Jornal O Globo de 5/4/1982 (p. 24).",
+        date: "5/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A7.jpg"],
+      },
+      {
+        id: "doc-reportagem-a8",
+        title: "Jornal do Brasil, 5/4/1982",
+        description:
+          "Divulgação do concerto em homenagem a Villa-Lobos dentro das comemorações dos 60 anos da Semana de Arte Moderna com participação do Coral Harmonia no Jornal do Brasil (Caderno B) 5/4/1982 (p. 4).",
+        date: "5/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A8.jpg"],
+      },
+      {
+        id: "doc-reportagem-a9",
+        title: "Jornal O Globo, 11/4/1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 no Jornal O Globo de 11/4/1982 [s.p.].",
+        date: "11/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/A9.jpg"],
+      },
+      {
+        id: "doc-reportagem-b1",
+        title: "Jornal O Globo, 12/4/1982 (p. 17)",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 no Jornal O Globo de 11/4/1982 [p. 17].",
+        date: "12/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B1.jpg"],
+      },
+      {
+        id: "doc-reportagem-b2",
+        title: "Jornal O Globo, 12/4/1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 no Jornal O Globo de 11/4/1982 [s.p.].",
+        date: "12/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B2.jpg"],
+      },
+      {
+        id: "doc-reportagem-b3",
+        title: "Jornal do Brasil, 12/4/1982",
+        description:
+          "Coluna de Luiz Paulo Horta mencionando o concerto do Coral Harmonia na Igreja de São José no Jornal do Brasil (Caderno B) de 12/4/1982 [s.p.].",
+        date: "12/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B3.jpg"],
+      },
+      {
+        id: "doc-reportagem-b4",
+        title: "Jornal O Globo, 13/4/1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 no Jornal O Globo de 13/4/1982 [s.p.].",
+        date: "13/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B4.jpg"],
+      },
+      {
+        id: "doc-reportagem-b5",
+        title: "Jornal O Globo, 14/4/1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 no Jornal O Globo de 14/4/1982 [s.p.].",
+        date: "14/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B5.jpg"],
+      },
+      {
+        id: "doc-reportagem-b6",
+        title: "Jornal do Brasil, 14/4/1982",
+        description:
+          "Divulgação da participação do Coral Harmonia no Projeto Música no Corredor Cultural com apresentação na Igreja de São José no Jornal do Brasil (Caderno B) de 14/4/1982 (p. 8).",
+        date: "14/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B6.jpg"],
+      },
+      {
+        id: "doc-reportagem-b7",
+        title: "Jornal O Globo, 14/4/1982 (p. 33)",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José no Jornal O Globo de 13/4/1982 [p. 33].",
+        date: "14/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B7.jpg"],
+      },
+      {
+        id: "doc-reportagem-b8",
+        title: "Jornal do Brasil, 27/4/1982",
+        description:
+          "Grade da programação da TVE (Canal 2) com a participação do Coral Harmonia no Programa Maestro no Jornal do Brasil (Caderno B) de 27/4/1982 (p. 5).",
+        date: "27/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B8.jpg"],
+      },
+      {
+        id: "doc-reportagem-b9",
+        title: "Jornal dos Sports, 27/4/1982",
+        description:
+          "Grade da programação da TVE (Canal 2) com a participação do Coral Harmonia no Programa Maestro no Jornal dos Sports de 27/4/1982 (p. 9).",
+        date: "27/4/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/B9.jpg"],
+      },
+      {
+        id: "doc-reportagem-c1",
+        title: "Jornal do Brasil, 3/6/1982",
+        description:
+          "Divulgação do concerto de abertura do I Concurso Sul América de Música no qual o Coral Harmonia e o Coral Brigadeiro Schorcht participarão com a Camerata Sesc em um recorte do Jornal do Brasil (Caderno B) de 3/6/1982 (p. 7).",
+        date: "3/6/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C1.jpg"],
+      },
+      {
+        id: "doc-reportagem-c2",
+        title: "Jornal O Globo, 3/6/1982",
+        description:
+          "Divulgação do concerto inaugural do Concurso Jovens Concertistas Brasileiros no qual o Coral Harmonia participará com a Camerata Sesc de São Paulo em um recorte do Jornal O Globo de 3/6/1982 (p. 46).",
+        date: "3/6/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C2.jpg"],
+      },
+      {
+        id: "doc-reportagem-c3",
+        title: "Jornal do Brasil, 4/6/1982",
+        description:
+          "Divulgação do concerto de abertura do I Concurso Sul América de Música no qual o Coral Harmonia e o Coral Brigadeiro Schorcht participarão com a Orquestra Camerata Sesc em um recorte do Jornal do Brasil (Caderno B) de 4/6/1982 (p. 9).",
+        date: "4/6/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C3.jpg"],
+      },
+      {
+        id: "doc-reportagem-c4",
+        title: "Jornal do Brasil, 29/8/1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na série de concertos “Segunda Primavera Musical” promovida pela Aliança Francesa do Rio em 01/9/1982 em um recorte do Jornal do Brasil de 29/8/1982 [s.p.].",
+        date: "29/8/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C4.jpg"],
+      },
+      {
+        id: "doc-reportagem-c5",
+        title: "Jornal do Brasil, 30/8/1982",
+        description:
+          "Coluna de Luiz Paulo Horta com menção à participação do Coral Harmonia na série de concertos “Segunda Primavera Musical” promovida pela Aliança Francesa do Rio em um recorte do Jornal do Brasil de 30/8/1982 [s.p.].",
+        date: "30/8/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C5.jpg"],
+      },
+      {
+        id: "doc-reportagem-c6",
+        title: "O Estado, 28/10/1982",
+        description:
+          "Reportagem sobre Ester Scliar na qual consta que o Coral Harmonia participará do concerto em sua homenagem interpretando seis obras da compositora em um recorte do jornal O Estado (Florianópolis) de 28/10/1982 (p. 29).",
+        date: "28/10/1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C6.jpg"],
+      },
+      {
+        id: "doc-reportagem-c7",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Igreja de São José em 14/4/1982 em um recorte sem identificação de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C7.jpg"],
+      },
+      {
+        id: "doc-reportagem-c8",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Divulgação da participação do Coral Harmonia no Projeto Música no Corredor Cultural com apresentação na Igreja de São José em um recorte sem identificação que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C8.jpg"],
+      },
+      {
+        id: "doc-reportagem-c9",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Divulgação da participação do Coral Harmonia no Projeto Música no Corredor Cultural em um recorte sem identificação que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/C9.jpg"],
+      },
+      {
+        id: "doc-reportagem-d1",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Nota sobre a participação do Coral Harmonia no Programa Maestro da TVE em um recorte sem identificação que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D1.jpg"],
+      },
+      {
+        id: "doc-reportagem-d2",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Grade da programação da TVE (Canal 2) com a participação do Coral Harmonia no Programa Maestro em um recorte sem identificação que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D2.jpg"],
+      },
+      {
+        id: "doc-reportagem-d3",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Reportagem sobre o I Concurso Sul América de Jovens Concertistas Brasileiros no qual o Coral Harmonia participará da abertura na música “Terras de Manirema” de Ronaldo Miranda em um recorte sem identificação e que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D3.jpg"],
+      },
+      {
+        id: "doc-reportagem-d4",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Divulgação do concerto de abertura do Concurso Jovens Concertistas Brasileiros no qual o Coral Harmonia participará com a Camerata Sesc de São Paulo em um recorte sem identificação e que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D4.jpg"],
+      },
+      {
+        id: "doc-reportagem-d5",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Coluna de Luiz Paulo Horta com menção ao concerto de abertura do I Concurso Sul América de Jovens Concertistas Brasileiros no qual o Coral Harmonia e o Coral Brigadeiro Schorcht participarão em um recorte sem identificação e que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D5.jpg"],
+      },
+      {
+        id: "doc-reportagem-d6",
+        title: "Recorte sem identificação, 1982",
+        description:
+          "Divulgação do concerto do Coral Harmonia na série de concertos “Segunda Primavera Musical” promovida pela Aliança Francesa do Rio em 01/9 em um recorte sem identificação, mas que presume-se ser de 1982.",
+        date: "1982",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D6.jpg"],
+      },
+      {
+        id: "doc-reportagem-d7",
+        title: "Jornal do Brasil, 10/3/1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Aliança Francesa do Méier no dia 15/3/1984.",
+        date: "10/3/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D7.jpg"],
+      },
+      {
+        id: "doc-reportagem-d8",
+        title: "Jornal do Brasil, 11/3/1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia na Aliança Francesa do Méier no dia 15/3/1984.",
+        date: "11/3/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D8.jpg"],
+      },
+      {
+        id: "doc-reportagem-d9",
+        title: "O Globo, 21/9/1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte. Publicação do O Globo (Segundo Caderno) de 21/9/1984 (p. 5).",
+        date: "21/9/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/D9.jpg"],
+      },
+      {
+        id: "doc-reportagem-e1",
+        title: "O Globo, 22/9/1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte. Publicação do O Globo (Segundo Caderno) de 22/9/1984 (p. 5).",
+        date: "22/9/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E1.jpg"],
+      },
+      {
+        id: "doc-reportagem-e2",
+        title: "O Globo, 23/9/1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte. Publicação do O Globo (Segundo Caderno) de 23/9/1984 (p. 4).",
+        date: "23/9/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E2.jpg"],
+      },
+      {
+        id: "doc-reportagem-e3",
+        title: "O Globo, 24/9/1984",
+        description:
+          "Notícia sobre o concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte como parte integrante do Festival Villa-Lobos.",
+        date: "24/9/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E3.jpg"],
+      },
+      {
+        id: "doc-reportagem-e4",
+        title: "O Globo, 24/9/1984 (Segundo Caderno)",
+        description:
+          "Divulgação do concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte. Publicação do O Globo (Segundo Caderno) de 24/9/1984 (p. 5).",
+        date: "24/9/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E4.jpg"],
+      },
+      {
+        id: "doc-reportagem-e5",
+        title: "Jornal do Brasil, 4 a 7/10/1984 e O Globo, 07/10/1984",
+        description:
+          "Divulgações do concerto do Coral Harmonia na Sala Cecília Meireles no dia 07/10/1984.",
+        date: "4 a 7/10/1984 e 07/10/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E5.jpg"],
+      },
+      {
+        id: "doc-reportagem-e6",
+        title: "Jornal do Brasil, 26/10/1984",
+        description:
+          "Notícia sobre o lançamento do LP do Coral Harmonia no dia 26/10/1984 na Sala Cecília Meireles.",
+        date: "26/10/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E6.jpg"],
+      },
+      {
+        id: "doc-reportagem-e7",
+        title: "Jornal do Brasil, 30/10/1984",
+        description:
+          "Reportagem de Ronaldo Miranda sobre 9º Concurso de Corais do Jornal do Brasil, no qual o Coral do Colégio Brigadeiro Schorcht ganhou o primeiro prêmio na categoria corais de vozes mistas.",
+        date: "30/10/1984",
+        category: "reportagens",
+        notes: "",
+        images: [
+          "/images/documentos/_reportagens/E7a.jpg",
+          "/images/documentos/_reportagens/E7b.jpg",
+        ],
+      },
+      {
+        id: "doc-reportagem-e8",
+        title: "Jornal do Brasil, 14/11/1984",
+        description:
+          "Divulgação de recital no Salão Leopoldo Miguez da Escola de Música da UFRJ com a participação do Coral Harmonia.",
+        date: "14/11/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E8.jpg"],
+      },
+      {
+        id: "doc-reportagem-e9",
+        title: "Jornal do Brasil, 28/11/1984",
+        description:
+          "Coluna de Luiz Paulo Horta com divulgação de concerto do Coral Harmonia no Teatro Maison de France no dia 29/11/1984 às 19h.",
+        date: "28/11/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/E9.jpg"],
+      },
+      {
+        id: "doc-reportagem-f1",
+        title: "Jornal do Brasil, 29/11/1984",
+        description:
+          "Divulgação de concerto do Coral Harmonia no Teatro Maison de France no dia 29/11/1984 às 19h.",
+        date: "29/11/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F1.jpg"],
+      },
+      {
+        id: "doc-reportagem-f2",
+        title: "Jornal do Brasil, 2/12/1984",
+        description:
+          "Coluna de Luiz Paulo Horta com divulgação de concerto do Coral Harmonia no Maxim’s no dia 03/12/1984.",
+        date: "2/12/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F2.jpg"],
+      },
+      {
+        id: "doc-reportagem-f3",
+        title: "Jornal do Brasil, 3/12/1984",
+        description:
+          "Divulgação de concerto do Coral Harmonia na série Les Concerts du Maxim’s no dia 03/12/1984 às 16h.",
+        date: "3/12/1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F3.jpg"],
+      },
+      {
+        id: "doc-reportagem-f4",
+        title: "Recorte sem identificação, 1984",
+        description:
+          "Coluna de Luiz Paulo Horta sobre Francisco Mignone, na qual o Coral Harmonia é mencionado como um dos grupos que participaram da série de concertos do Projeto Mignone promovido pela UFF (pela reportagem, presume-se que foi publicada em 1984).",
+        date: "1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F4.jpg"],
+      },
+      {
+        id: "doc-reportagem-f5",
+        title: "Recorte sem identificação, 1984",
+        description:
+          "Coluna de Luiz Paulo Horta sobre Francisco Mignone, na qual o Coral Harmonia é mencionado como um dos grupos que participaram da série de concertos do Projeto Mignone promovido pela UFF (pela reportagem, presume-se que foi publicada em 1984).",
+        date: "1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F5.jpg"],
+      },
+      {
+        id: "doc-reportagem-f6",
+        title: "Recorte sem identificação, 1984",
+        description:
+          "Notícia sobre a participação do Coral Harmonia no Festival Villa-Lobos em um concerto conjunto com o Conjunto da ProArte (presume-se que seja de 1984 em função de notícias de mesmo teor encontrada em outros recortes desse ano).",
+        date: "1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F6.jpg"],
+      },
+      {
+        id: "doc-reportagem-f7",
+        title: "Recorte sem identificação, 1984",
+        description:
+          "Divulgação do concerto do Coral Harmonia em conjunto com o Coral da Pro Arte na Funarte (presume-se que seja de 1984 em função de notícias de mesmo teor encontrada em outros recortes desse ano).",
+        date: "1984",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F7.jpg"],
+      },
+      {
+        id: "doc-reportagem-f8",
+        title: "Jornal Vale dos Sinos, 7/10/1985",
+        description:
+          "Chamada de reportagem sobre o concerto “Vozes na Primavera” realizado no Instituto Concórdia no qual o Coral Harmonia foi um grupo convidado.",
+        date: "7/10/1985",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F8.jpg"],
+      },
+      {
+        id: "doc-reportagem-f9",
+        title: "Jornal Vale dos Sinos, 7/10/1985 (Sapucaia)",
+        description:
+          "Notícia sobre a visita do Coral Harmonia à Prefeitura de Sapucaia.",
+        date: "7/10/1985",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/F9.jpg"],
+      },
+      {
+        id: "doc-reportagem-g1",
+        title: "Jornal do Brasil, 7/4/1994",
+        description:
+          "Reportagem sobre o Encontro de Corais promovido pelo Museu Villa-Lobos com participação do Coral Harte Vocal no Jornal do Brasil (Caderno B) de 07/4/1994 (p. 2).",
+        date: "7/4/1994",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G1.jpg"],
+      },
+      {
+        id: "doc-reportagem-g2",
+        title: "O Fluminense, 11/4/1994",
+        description:
+          "Reportagem sobre o Encontro de Corais promovido pelo Museu Villa-Lobos com participação do Coral Entrecanto e do Coral Harte Vocal no Jornal O Fluminense (2º Caderno) de 11/4/1994 (p. 6).",
+        date: "11/4/1994",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G2.jpg"],
+      },
+      {
+        id: "doc-reportagem-g3",
+        title: "Veja Rio, 13/4/1994",
+        description:
+          "Divulgação de Encontro de Corais no Museu Villa-Lobos com participação do Coral Entrecanto e do Coral Harte Vocal na revista Veja Rio de 13/4/1994 (p. 43).",
+        date: "13/4/1994",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G3.jpg"],
+      },
+      {
+        id: "doc-reportagem-g4",
+        title: "Veja Rio, 2/8/1995",
+        description:
+          "Divulgação do concerto do Coral Harte Vocal na Sala Cecília Meireles em 04/8/1995 na Revista Veja Rio de 02/8/1995 (p. 45).",
+        date: "2/8/1995",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G4.jpg"],
+      },
+      {
+        id: "doc-reportagem-g5",
+        title: "Veja Rio, 27/3/1996",
+        description:
+          "Divulgação do concerto “Pérolas e Corais” de Francis Hime e Coral Harte Vocal na Revista Veja Rio de 27/3/1996 (p. 46).",
+        date: "27/3/1996",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G5.jpg"],
+      },
+      {
+        id: "doc-reportagem-g6",
+        title: "Recorte sem identificação, s.d.",
+        description:
+          "Divulgação do concerto do Coral Harmonia no Instituto Bennett em um recorte sem identificação e sem data.",
+        date: "",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G6.jpg"],
+      },
+      {
+        id: "doc-reportagem-g7",
+        title: "Recorte sem identificação, s.d.",
+        description:
+          "Notícia sobre a participação de Solange Pinto Mendonça em atividade de formação para regentes corais de Campos, atividade promovida pelo Orfeão Santa Cecília (sem ano identificado).",
+        date: "",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G7.jpg"],
+      },
+      {
+        id: "doc-reportagem-g8",
+        title: "Recorte sem identificação, s.d.",
+        description:
+          "Divulgação do concerto do Coral Harmonia no Ibam. O grupo é descrito como o que “tem importantes prêmios nacionais”.",
+        date: "",
+        category: "reportagens",
+        notes: "",
+        images: ["/images/documentos/_reportagens/G8.jpg"],
+      },
+    ],
+  },
 ];
 
 // Acervo visual do Repertório — cada imagem da pasta /public/images/repertorio
